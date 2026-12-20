@@ -107,24 +107,68 @@ body:has(.home-hero) #title-block-header {
   display: block;
 }
 
+/* 外部プロフィールリンク */
+
 .home-links {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 0.4rem;
-  margin-top: 0.8rem;
-  font-size: 0.9rem;
+  gap: 0.5rem;
+  margin-top: 1rem;
 }
+
+/* リンクを囲む段落 */
+
+.home-links p {
+  width: 100%;
+  margin: 0;
+}
+
+/* リンクのデザイン */
 
 .home-links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0.45rem 0.7rem;
+  box-sizing: border-box;
+
+  background: #f3f7f5;
+  border: 1px solid #dce8e2;
+  border-radius: 6px;
+
   color: #28594f;
-  text-decoration: none;
+  font-size: 0.85rem;
   font-weight: 600;
+  text-decoration: none;
+
+  transition: all 0.2s ease;
 }
 
+/* 外部リンクを示す矢印 */
+
+.home-links a::after {
+  content: "↗";
+  font-size: 1rem;
+  font-weight: 400;
+  opacity: 0.6;
+}
+
+/* マウスを重ねたとき */
+
 .home-links a:hover {
+  background: #e2eee8;
+  border-color: #8aafa0;
   color: #194d43;
-  text-decoration: underline;
+  transform: translateY(-2px);
+  box-shadow: 0 3px 8px rgba(40, 89, 79, 0.08);
+}
+
+/* キーボード操作時 */
+
+.home-links a:focus-visible {
+  outline: 2px solid #28594f;
+  outline-offset: 2px;
 }
 
 .home-photo > p,
