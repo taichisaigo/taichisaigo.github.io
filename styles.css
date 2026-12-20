@@ -276,3 +276,23 @@ body:has(.home-hero) #title-block-header {
     transition: none;
   }
 }
+
+/* ナビゲーションの文字色 */
+
+#quarto-header .navbar .nav-link {
+  color: #394b45 !important;
+}
+
+/* カーソルを合わせたとき */
+
+#quarto-header .navbar .nav-link:hover {
+  color: #28594f !important;
+}
+
+/* 現在選択しているページ */
+
+#quarto-header .navbar .nav-link.active,
+#quarto-header .navbar .nav-link[aria-current="page"] {
+  color: #28594f !important;
+  font-weight: 700;
+}
