@@ -22,6 +22,8 @@ website:
             href: research.qmd
           - text: "Publications & Presentations"
             href: works.qmd
+          - text: "CV"
+            href: cv.qmd
 
       - text: "日本語"
         menu:
