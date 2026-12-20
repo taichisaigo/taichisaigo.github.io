@@ -1,11 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap');
 
-/* 基本デザイン */
-
 body {
   font-family: "Noto Sans JP", sans-serif;
-
-  color: #303a3a;
+  font-weight: 500;
+  color: #252d2b;
   line-height: 1.8;
   font-size: 16px;
 }
