@@ -22,7 +22,7 @@ lang: ja
 
 :::: {.home-photo}
 
-![西郷太一](profile.jpg)
+![](profile.jpg){fig-alt="西郷太一"}
 
 ::: {.home-links}
 
