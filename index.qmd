@@ -7,7 +7,9 @@ lang: en
 
 :::: {.home-profile}
 
-# Taichi Saigo
+::: {.home-name}
+Taichi Saigo
+:::
 
 ::: {.home-affiliation}
 
