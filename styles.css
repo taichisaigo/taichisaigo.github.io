@@ -205,3 +205,49 @@ body:has(.home-hero) #title-block-header {
 .home-profile h3 {
   margin-top: 1.5rem;
 }
+
+/* ナビゲーションバー：新島の写真 */
+
+#quarto-header .navbar {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+/* 写真を背景に準備する */
+
+#quarto-header .navbar::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      rgba(255, 255, 255, 0.65),
+      rgba(255, 255, 255, 0.65)
+    ),
+    url("niijima-bg.webp");
+
+  background-size: cover;
+  background-position: center 70%;
+
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+/* メニューの文字を写真より手前に表示 */
+
+#quarto-header .navbar > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Home・CV・Worksにカーソルを合わせたとき */
+
+@media (hover: hover) {
+  #quarto-header .navbar:has(.navbar-nav.me-auto .nav-link:hover)::before {
+    opacity: 1;
+  }
+}
