@@ -13,7 +13,7 @@ I am a PhD student at SOKENDAI, based at the National
 Institute for Japanese Language and Linguistics (NINJAL).
 
 My research focuses on Japanese syntax and semantics,
-language documentation, and community-based research.
+language documentation and revitalization, and community-based research.
 
 ## Research Interests
 
@@ -21,14 +21,6 @@ language documentation, and community-based research.
 - Language documentation
 - Language revitalization
 - Community-based research
-
-## Research Projects
-
-### Niijima Dialect Documentation Project
-
-I am working with local community members to document
-the Niijima dialect and the traditional knowledge
-associated with it.
 
 ## Publications
 
