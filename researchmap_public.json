@@ -1,0 +1,388 @@
+{
+  "source": "researchmap JSONL export",
+  "export_date": "2026-12-20",
+  "note": "Public bibliographic fields only. Excludes all display=closed records and researcher profile/personal details.",
+  "items": [
+    {
+      "kind": "presentation",
+      "title": {
+        "en": "Documenting Traditional Ecological Knowledge Through Dialect Discourse: A Community-Based Documentation Project on Niijima Island, Tokyo"
+      },
+      "contributors": {
+        "en": [
+          "Taichi Saigo"
+        ]
+      },
+      "date": "2026-12-16",
+      "venue": {
+        "en": "Languages & Language at the Crossroads of Disciplines: 3rd Annual LLcD Meeting"
+      },
+      "presentation_type": "poster_presentation"
+    },
+    {
+      "kind": "presentation",
+      "title": {
+        "en": "Adjectival Presentational Sentences and Perceptual Experience in Japanese"
+      },
+      "contributors": {
+        "en": [
+          "Taichi Saigo"
+        ]
+      },
+      "date": "2026-11-10",
+      "venue": {
+        "en": "ILAS–NINJAL Joint Conference on Semantics"
+      },
+      "presentation_type": "oral_presentation"
+    },
+    {
+      "kind": "presentation",
+      "title": {
+        "ja": "リジェネラティブな危機言語研究に向けて"
+      },
+      "contributors": {
+        "ja": [
+          "西郷太一",
+          "谷口ジョイ",
+          "山田真寛"
+        ]
+      },
+      "date": "2026-09-03",
+      "venue": {
+        "ja": "令和8年度 第1回「危機言語の保存と日琉諸語のプロソディー」合同研究発表会"
+      },
+      "presentation_type": "oral_presentation"
+    },
+    {
+      "kind": "presentation",
+      "title": {
+        "en": "Regenerative Sustainability for Endangered Language Studies"
+      },
+      "contributors": {
+        "en": [
+          "Taichi Saigo",
+          "Joy Taniguchi",
+          "Masahiro Yamada"
+        ]
+      },
+      "date": "2026-09-02",
+      "venue": {
+        "en": "Documenting and Revitalizing Endangered Languages: Perspectives from Psycholinguistics and Digital Humanities"
+      },
+      "presentation_type": "oral_presentation"
+    },
+    {
+      "kind": "presentation",
+      "title": {
+        "en": "Interpretive Variation in Japanese Dative Subject Constructions: The Locus of Characterization"
+      },
+      "contributors": {
+        "en": [
+          "Taichi Saigo"
+        ]
+      },
+      "date": "2026-08-06",
+      "venue": {
+        "en": "The 33rd Japanese/Korean Linguistics Conference"
+      },
+      "presentation_type": "poster_presentation"
+    },
+    {
+      "kind": "presentation",
+      "title": {
+        "ja": "東京都新島における児童生徒の方言意識"
+      },
+      "contributors": {
+        "ja": [
+          "西郷太一"
+        ]
+      },
+      "date": "2026-05-23",
+      "venue": {
+        "ja": "日本語学会2026年度春季大会"
+      },
+      "presentation_type": "poster_presentation"
+    },
+    {
+      "kind": "presentation",
+      "title": {
+        "ja": "新島方言ドキュメンテーションのこれまでとこれから－協働体制の構築に向けて"
+      },
+      "contributors": {
+        "ja": [
+          "西郷太一"
+        ]
+      },
+      "date": "2026-03-14",
+      "venue": {
+        "ja": "令和7年度 第2回「危機言語の保存と日琉諸語のプロソディー」合同研究発表会"
+      },
+      "presentation_type": "oral_presentation"
+    },
+    {
+      "kind": "presentation",
+      "title": {
+        "ja": "「言語 × 伝統生態知 × 地理情報」による新島方言ドキュメンテーションの試み"
+      },
+      "contributors": {
+        "ja": [
+          "西郷太一"
+        ]
+      },
+      "date": "2026-02-28",
+      "venue": {
+        "ja": "第4回 DH若手の会（2026冬）"
+      },
+      "presentation_type": "poster_presentation"
+    },
+    {
+      "kind": "presentation",
+      "title": {
+        "ja": "与格主語構文の意味的特徴の再検討",
+        "en": "Reconsidering the Semantic Characteristics of Dative Subject Constructions"
+      },
+      "contributors": {
+        "ja": [
+          "西郷太一"
+        ],
+        "en": [
+          "Taichi Saigo"
+        ]
+      },
+      "date": "2025-10-25",
+      "venue": {
+        "ja": "日本語学会2025年度秋季大会",
+        "en": "The 2025 Fall Conference of the Society for Japanese Linguistics"
+      },
+      "presentation_type": "oral_presentation"
+    },
+    {
+      "kind": "presentation",
+      "title": {
+        "en": "Collaborative Work on Endangered Languages and Dialects in Japan at the National Institute for Japanese Language and Linguistics (NINJAL): Niijima as a Case Study"
+      },
+      "contributors": {
+        "en": [
+          "Taichi Saigo",
+          "Shin Fukuda"
+        ]
+      },
+      "date": "2025-10-07",
+      "venue": {
+        "en": "Tuesday Seminar, Department of Linguistics, University of Hawaiʻi at Mānoa"
+      },
+      "presentation_type": "oral_presentation"
+    },
+    {
+      "kind": "presentation",
+      "title": {
+        "en": "A Discourse-Based, Community-Driven Encyclopedia of the Niijima Dialect"
+      },
+      "contributors": {
+        "en": [
+          "Taichi Saigo"
+        ]
+      },
+      "date": "2025-09-19",
+      "venue": {
+        "en": "Chuo-UHM-UTokyo Student Conference on Linguistics, Psycholinguistics and Second Language Acquisition"
+      },
+      "presentation_type": "poster_presentation"
+    },
+    {
+      "kind": "presentation",
+      "title": {
+        "ja": "日本語の主格制限について考える",
+        "en": "Considering nominative restriction of Japanese"
+      },
+      "contributors": {
+        "ja": [
+          "西郷太一"
+        ],
+        "en": [
+          "Taichi Saigo"
+        ]
+      },
+      "date": "2024-10-16",
+      "venue": {
+        "ja": "Luncheon Linguistics, 東京外国語大学語学研究所",
+        "en": "Luncheon Linguistics"
+      },
+      "presentation_type": "oral_presentation"
+    },
+    {
+      "kind": "presentation",
+      "title": {
+        "ja": "中間構文から見た与格主語構文－主に「属性化」と「ニトッテ」標示について－",
+        "en": "On dative subject constructions from the perspective of middle constructions: focusing mainly on “attributization” and “ni-totte marking”"
+      },
+      "contributors": {
+        "ja": [
+          "西郷太一"
+        ],
+        "en": [
+          "Taichi Saigo"
+        ]
+      },
+      "date": "2024-10-06",
+      "venue": {
+        "ja": "日本エドワード・サピア協会第39回研究発表会",
+        "en": "The 39th Annual Research Conference of the Edward Sapir Society of Japan"
+      },
+      "presentation_type": "oral_presentation"
+    },
+    {
+      "kind": "presentation",
+      "title": {
+        "ja": "非規範的構文における「ニ－ヲ」型フレームの非存在についての解釈－統語構造の観点から－",
+        "en": "An interpretation of the non-existence of the \"ni-o\" frame in non-canonical constructions: from the perspective of syntactic structure"
+      },
+      "contributors": {
+        "ja": [
+          "西郷太一"
+        ],
+        "en": [
+          "Taichi Saigo"
+        ]
+      },
+      "date": "2024-05-01",
+      "venue": {
+        "ja": "日本語学会2024年度春季大会",
+        "en": "The 2024 Spring Conference of the Society for Japanese Linguistics"
+      },
+      "presentation_type": "poster_presentation"
+    },
+    {
+      "kind": "presentation",
+      "title": {
+        "ja": "受身の意味を表す他動詞についての一考察－「教わる」と「教えられる」の対立を中心に－",
+        "en": "A study on transitive verbs expressing passive meaning: focusing on the contrast between “osowar-u” and “oshie-rare-ru”"
+      },
+      "contributors": {
+        "ja": [
+          "西郷太一"
+        ],
+        "en": [
+          "Taichi Saigo"
+        ]
+      },
+      "date": "2023-10-07",
+      "venue": {
+        "ja": "日本エドワード・サピア協会第38回研究発表会",
+        "en": "The 38th Annual Research Conference of the Edward Sapir Society of Japan"
+      },
+      "presentation_type": "oral_presentation"
+    },
+    {
+      "kind": "paper",
+      "title": {
+        "ja": "東京都新島における児童生徒の方言意識－小・中・高校生を対象としたアンケート調査から－",
+        "en": "Dialect attitudes in Niijima, Tokyo: A questionnaire survey of elementary, junior high, and high school students"
+      },
+      "contributors": {
+        "ja": [
+          "西郷太一"
+        ],
+        "en": [
+          "Taichi Saigo"
+        ]
+      },
+      "date": "2027-01",
+      "venue": {
+        "ja": "国立国語研究所論集",
+        "en": "NINJAL Research Papers"
+      },
+      "volume": "32",
+      "starting_page": "143",
+      "ending_page": "159",
+      "status": "forthcoming"
+    },
+    {
+      "kind": "paper",
+      "title": {
+        "ja": "新島方言ドキュメンテーションのこれまでとこれから－協働体制の構築に向けて－",
+        "en": "Past and Future Directions of Niijima Dialect Documentation: Toward the Development of a Collaborative Framework"
+      },
+      "contributors": {
+        "ja": [
+          "西郷太一"
+        ],
+        "en": [
+          "Taichi Saigo"
+        ]
+      },
+      "date": "2026-09",
+      "venue": {
+        "ja": "日琉諸語の記述・保存研究",
+        "en": "Studies in the Description and Documentation of Japonic Languages"
+      },
+      "volume": "5",
+      "starting_page": "13",
+      "ending_page": "29"
+    },
+    {
+      "kind": "paper",
+      "title": {
+        "ja": "「主格保持の原則」の射程について",
+        "en": "On the Scope of the \"Principle of Nominative\""
+      },
+      "contributors": {
+        "ja": [
+          "西郷 太一"
+        ]
+      },
+      "date": "2024-03",
+      "venue": {
+        "ja": "日本語文法 / 日本語文法学会 編"
+      },
+      "volume": "24",
+      "number": "1",
+      "starting_page": "97",
+      "ending_page": "105",
+      "url": "https://cir.nii.ac.jp/crid/1520018838437255552?lang=ja"
+    },
+    {
+      "kind": "paper",
+      "title": {
+        "ja": "受身の意味をあらわす他動詞について : 「教わる」「教えられる」の対比を中心に",
+        "en": "On Transitive Verbs Expressing Passive Meaning : The Contrast between \"osowar-u\" and \"osie-rare-ru\""
+      },
+      "contributors": {
+        "ja": [
+          "西郷 太一"
+        ]
+      },
+      "date": "2024-03",
+      "venue": {
+        "ja": "日本エドワード・サピア協会研究年報"
+      },
+      "number": "38",
+      "starting_page": "21",
+      "ending_page": "34",
+      "url": "https://cir.nii.ac.jp/crid/1520301872586928640?lang=ja"
+    },
+    {
+      "kind": "book",
+      "title": {
+        "ja": "新島若郷方言百科事典－若郷の世界"
+      },
+      "contributors": {
+        "ja": [
+          "磯部朝子",
+          "岩永達恵",
+          "小久保正雄",
+          "西郷太一",
+          "櫻井佐和美",
+          "前田好眞江",
+          "宮川清み",
+          "山本新"
+        ]
+      },
+      "date": "2026-05",
+      "publisher": {
+        "ja": "新島方言プロジェクト"
+      },
+      "role": "editor"
+    }
+  ]
+}

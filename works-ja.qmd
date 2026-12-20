@@ -6,13 +6,7 @@ toc: true
 
 [English](works.qmd)
 
-## 論文・著書
-
-準備中
-
-## 学会発表
-
-準備中
+{{< include _works_ja.md >}}
 
 ## 受賞歴
 

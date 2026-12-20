@@ -6,13 +6,7 @@ toc: true
 
 [日本語](works-ja.qmd)
 
-## Publications
-
-Coming soon.
-
-## Presentations
-
-Coming soon.
+{{< include _works_en.md >}}
 
 ## Awards and Honors
 
