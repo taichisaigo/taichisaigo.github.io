@@ -1,6 +1,12 @@
 ---
 title: "Taichi Saigo"
 lang: en
+about:
+  id: home-intro
+  template: solana
+  image: profile.jpg
+  image-width: 190px
+  image-shape: rounded
 ---
 
 ::: {.home-affiliation}
