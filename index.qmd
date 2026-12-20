@@ -18,8 +18,8 @@ language documentation and revitalization, and community-based research.
 ## Research Interests
 
 - Japanese syntax and semantics
-- Language documentation
-- Language revitalization
+- Niijima dialect
+- Language documentation and revitalization
 - Community-based research
 
 ## Publications
