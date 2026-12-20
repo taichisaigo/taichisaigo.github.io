@@ -12,9 +12,18 @@ website:
 
     left:
       - text: "English"
-        href: index.qmd
+        menu:
+          - text: "Home"
+            href: index.qmd
+          - text: "Publications & Presentations"
+            href: works.qmd
+
       - text: "日本語"
-        href: ja.qmd
+        menu:
+          - text: "ホーム"
+            href: ja.qmd
+          - text: "研究業績"
+            href: works-ja.qmd
 
 format:
   html:
