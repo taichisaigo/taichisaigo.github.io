@@ -20,3 +20,6 @@ format:
   html:
     theme: cosmo
     toc: false
+    include-in-header:
+      - text: |
+          <meta name="google-site-verification" content="mtAP3Kp_W4dc-H08E8XcR34IJQprx2etZwjwgr6Uzco" />
