@@ -1,5 +1,6 @@
 project:
   type: website
+  pre-render: build_works.py
   resources:
     - navigation.js
 
