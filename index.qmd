@@ -18,6 +18,17 @@ Graduate Research Fellow, National Institute for Japanese Language and Linguisti
 
 :::
 
+## Research Interests
+
+### Japanese Linguistics
+
+Japanese syntax and semantics.
+
+### Language Documentation
+
+I am working with local community members on the documentation and revitalization of the Niijima dialect, spoken on Niijima Island, Tokyo, Japan.<br>
+I am also interested in the roles of researchers in community-based language research.
+
 ::::
 
 :::: {.home-photo}
@@ -38,13 +49,3 @@ Graduate Research Fellow, National Institute for Japanese Language and Linguisti
 
 :::
 
-## Research Interests
-
-### Japanese Linguistics
-
-Japanese syntax and semantics.
-
-### Language Documentation
-
-I am working with local community members on the documentation and revitalization of the Niijima dialect, spoken on Niijima Island, Tokyo, Japan.<br>
-I am also interested in the roles of researchers in community-based language research.
