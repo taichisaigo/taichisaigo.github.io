@@ -1,5 +1,7 @@
 project:
   type: website
+  resources:
+    - navigation.js
 
 website:
   title: "Taichi Saigo"
@@ -8,29 +10,24 @@ website:
 
   page-footer:
     left: "© 2026 Taichi Saigo"
-    
+
   navbar:
     background: light
     search: false
 
     left:
-      - text: "English"
-        menu:
-          - text: "Home"
-            href: index.qmd
-          - text: "Publications & Presentations"
-            href: works.qmd
-          - text: "CV"
-            href: cv.qmd
+      - text: "Home"
+        href: index.qmd
 
+      - text: "CV"
+        href: cv.qmd
+
+      - text: "Works"
+        href: works.qmd
+
+    right:
       - text: "日本語"
-        menu:
-          - text: "ホーム"
-            href: ja.qmd
-          - text: "研究業績"
-            href: works-ja.qmd
-          - text: "CV"
-            href: cv-ja.qmd
+        href: ja.qmd
 
 format:
   html:
@@ -40,3 +37,4 @@ format:
     include-in-header:
       - text: |
           <meta name="google-site-verification" content="mtAP3Kp_W4dc-H08E8XcR34IJQprx2etZwjwgr6Uzco" />
+          <script src="/navigation.js" defer></script>
