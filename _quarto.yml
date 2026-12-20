@@ -19,6 +19,7 @@ website:
 format:
   html:
     theme: cosmo
+    css: styles.css
     toc: false
     include-in-header:
       - text: |
