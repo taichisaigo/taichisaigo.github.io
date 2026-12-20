@@ -206,3 +206,73 @@ body:has(.home-hero) #title-block-header {
   margin-top: 1.5rem;
 }
 
+/* ========================================
+   ナビゲーションバーのデザイン
+======================================== */
+
+/* リボン全体 */
+
+#quarto-header .navbar {
+  transition:
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* メニューにカーソルを合わせると背景色が変わる */
+
+@media (hover: hover) {
+  #quarto-header .navbar:has(.nav-link:hover) {
+    background-color: #edf4f0 !important;
+    box-shadow: 0 3px 12px rgba(40, 89, 79, 0.08);
+  }
+}
+
+/* メニューの文字 */
+
+#quarto-header .navbar-nav .nav-link {
+  position: relative;
+  transition: color 0.25s ease;
+}
+
+/* メニューの下に表示する短い線 */
+
+#quarto-header .navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0.7rem;
+  right: 0.7rem;
+  bottom: 0.2rem;
+  height: 2px;
+
+  background-color: #28594f;
+
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s ease;
+}
+
+/* カーソルを合わせたとき */
+
+#quarto-header .navbar-nav .nav-link:hover {
+  color: #28594f !important;
+}
+
+#quarto-header .navbar-nav .nav-link:hover::after {
+  transform: scaleX(1);
+}
+
+/* 現在開いているページ */
+
+#quarto-header .navbar-nav .nav-link.active::after {
+  transform: scaleX(1);
+}
+
+/* アニメーションを減らす設定への対応 */
+
+@media (prefers-reduced-motion: reduce) {
+  #quarto-header .navbar,
+  #quarto-header .navbar-nav .nav-link,
+  #quarto-header .navbar-nav .nav-link::after {
+    transition: none;
+  }
+}
