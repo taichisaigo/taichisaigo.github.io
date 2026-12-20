@@ -1,24 +1,41 @@
 ---
 title: "Taichi Saigo"
 lang: en
-about:
-  id: home-intro
-  template: solana
-  image: profile.jpg
-  image-width: 190px
-  image-shape: rounded
+title-block-style: none
 ---
 
-::: {.home-affiliation}
-PhD Student, SOKENDAI<br>
-Graduate Research Fellow, National Institute for Japanese Language and Linguistics (NINJAL)
-:::
+<div class="home-hero">
+
+  <div class="home-profile">
+
+    <h1>Taichi Saigo</h1>
+
+    <div class="home-affiliation">
+      PhD Student, SOKENDAI<br>
+      Graduate Research Fellow, National Institute for Japanese Language and Linguistics (NINJAL)
+    </div>
+
+  </div>
+
+  <div class="home-photo">
+
+    <img src="profile.jpg" alt="Taichi Saigo">
+
+    <div class="home-links">
+      <a href="https://researchmap.jp/TaichiSaigo">researchmap</a>
+      <a href="https://orcid.org/0009-0006-0488-6074">ORCID</a>
+      <a href="https://x.com/taichi_saigo">X</a>
+    </div>
+
+  </div>
+
+</div>
 
 ## Research Interests
 
 ### Japanese Linguistics
 
-Japanese syntax, semantics and their Interface.
+Japanese syntax and semantics.
 
 ### Language Documentation
 
