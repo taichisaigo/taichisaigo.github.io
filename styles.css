@@ -206,15 +206,18 @@ body:has(.home-hero) #title-block-header {
   margin-top: 1.5rem;
 }
 
-/* ナビゲーションバー：新島の写真 */
+/* ========================================
+   ナビゲーションバー：新島の写真
+======================================== */
+
+/* 写真を表示する領域 */
 
 #quarto-header .navbar {
   position: relative;
   isolation: isolate;
-  overflow: hidden;
 }
 
-/* 写真を背景に準備する */
+/* 背景写真 */
 
 #quarto-header .navbar::before {
   content: "";
@@ -223,15 +226,16 @@ body:has(.home-hero) #title-block-header {
   z-index: 0;
   pointer-events: none;
 
-  background:
+  background-image:
     linear-gradient(
-      rgba(255, 255, 255, 0.65),
-      rgba(255, 255, 255, 0.65)
+      rgba(255, 255, 255, 0.55),
+      rgba(255, 255, 255, 0.55)
     ),
-    url("niijima-bg.webp");
+    url("/niijima-bg.webp");
 
   background-size: cover;
-  background-position: center 70%;
+  background-position: center 75%;
+  background-repeat: no-repeat;
 
   opacity: 0;
   transition: opacity 0.4s ease;
@@ -244,10 +248,10 @@ body:has(.home-hero) #title-block-header {
   z-index: 1;
 }
 
-/* Home・CV・Worksにカーソルを合わせたとき */
+/* カーソルを合わせると写真が現れる */
 
 @media (hover: hover) {
-  #quarto-header .navbar:has(.navbar-nav.me-auto .nav-link:hover)::before {
+  #quarto-header .navbar:has(.navbar-nav .nav-link:hover)::before {
     opacity: 1;
   }
 }
