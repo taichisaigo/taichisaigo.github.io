@@ -10,7 +10,7 @@ National Institute for Japanese Language and Linguistics (NINJAL)
 
 ## About Me
 
-I am a PhD student at SOKENDAI, based at the National Institute for Japanese Language and Linguistics (NINJAL).
+I am a PhD student at SOKENDAI, based at the National Institute for Japanese Language and Linguistics (NINJAL).<br>
 
 My research interests include Japanese linguistics, language documentation and language revitalization.
 
@@ -22,6 +22,6 @@ I am interested in Japanese syntax and semantics.
 
 ### Language Documentation and Revitalization
 
-I am working with local community members on the documentation and revitalization of the Niijima dialect, spoken on Niijima Island, Tokyo, Japan.
+I am working with local community members on the documentation and revitalization of the Niijima dialect, spoken on Niijima Island, Tokyo, Japan.<br>
 
 I am also interested in the methodology of language documentation and the roles of researchers in community-based research.
