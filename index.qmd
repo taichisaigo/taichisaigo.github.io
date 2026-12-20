@@ -3,28 +3,25 @@ title: "Taichi Saigo"
 lang: en
 ---
 
+::: {.home-affiliation}
 PhD Student, SOKENDAI<br>
 National Institute for Japanese Language and Linguistics (NINJAL)
+:::
 
 ## About Me
 
-I am a PhD student at SOKENDAI, based at the National
-Institute for Japanese Language and Linguistics (NINJAL).
+I am a PhD student at SOKENDAI, based at the National Institute for Japanese Language and Linguistics (NINJAL).
 
-My research focuses on Japanese syntax and semantics,
-language documentation and revitalization, and community-based research.
+My research interests include Japanese linguistics and language documentation.
 
 ## Research Interests
 
-- Japanese syntax and semantics
-- Niijima dialect
-- Language documentation and revitalization
-- Community-based research
+### Japanese Linguistics
 
-## Publications
+I am interested in Japanese syntax and semantics.
 
-Coming soon.
+### Language Documentation
 
-## Contact
+I am working with local community members on the documentation and revitalization of the Niijima dialect, spoken on Niijima Island, Tokyo, Japan.
 
-Contact information will be added here.
+I am also interested in the methodology of language documentation and the roles of researchers in community-based research.
