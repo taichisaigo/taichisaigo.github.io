@@ -3,6 +3,8 @@ project:
 
 website:
   title: "Taichi Saigo"
+  site-url: "https://taichisaigo.github.io/"
+  description: "Academic website of Taichi Saigo (西郷太一), a PhD student at SOKENDAI and NINJAL. Research in Japanese linguistics and language documentation."
 
   navbar:
     background: light
