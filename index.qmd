@@ -12,7 +12,7 @@ Graduate Research Fellow, National Institute for Japanese Language and Linguisti
 
 ### Japanese Linguistics
 
-Japanese syntax and semantics.
+Japanese syntax, semantics and their Interface.
 
 ### Language Documentation
 
