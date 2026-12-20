@@ -1,36 +1,24 @@
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap');
 
-
-/* ========================================
-   基本デザイン
-======================================== */
+/* 基本デザイン */
 
 body {
   font-family: "Noto Sans JP", sans-serif;
-  font-weight: 500;
-  color: #252d2b;
-  line-height: 1.8;
   font-size: 16px;
+  font-weight: 500;
+  line-height: 1.8;
+  color: #252d2b;
 }
-
-
-/* 本文の幅 */
 
 main.content {
   max-width: 780px;
 }
-
-
-/* ページタイトル */
 
 h1 {
   font-size: 2.3rem;
   font-weight: 700;
   margin-bottom: 1.5rem;
 }
-
-
-/* セクション見出し */
 
 h2 {
   font-size: 1.4rem;
@@ -41,17 +29,11 @@ h2 {
   margin-top: 2.5rem;
 }
 
-
-/* 小見出し */
-
 h3 {
   font-size: 1.15rem;
   font-weight: 600;
   color: #28594f;
 }
-
-
-/* リンク */
 
 a {
   color: #287364;
@@ -61,8 +43,9 @@ a:hover {
   color: #194d43;
 }
 
-
-/* ナビゲーション */
+p {
+  margin-bottom: 1.2rem;
+}
 
 .navbar {
   border-bottom: 1px solid #e5e9e7;
@@ -73,19 +56,11 @@ a:hover {
 }
 
 
-/* 段落 */
+/* Home：プロフィール */
 
-p {
-  margin-bottom: 1.2rem;
+body:has(.home-hero) #title-block-header {
+  display: none !important;
 }
-
-
-/* ========================================
-   Home：プロフィール
-======================================== */
-
-
-/* プロフィール全体の配置 */
 
 .home-hero {
   display: grid;
@@ -95,19 +70,20 @@ p {
   margin-bottom: 3rem;
 }
 
-
-/* 氏名 */
-
-.home-profile h1 {
-  font-size: 2.6rem;
+.home-name {
+  font-size: 3rem;
   font-weight: 700;
+  line-height: 1.3;
   color: #243d36;
-  margin-top: 0;
   margin-bottom: 1.2rem;
 }
 
-
-/* 所属 */
+.home-name p {
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  margin: 0;
+}
 
 .home-affiliation {
   font-size: 1rem;
@@ -116,13 +92,10 @@ p {
   color: #394b45;
   border-left: 3px solid #28594f;
   padding-left: 1rem;
-  margin-bottom: 0;
 }
 
 
-/* ========================================
-   Home：プロフィール写真
-======================================== */
+/* Home：写真と外部リンク */
 
 .home-photo img {
   width: 100%;
@@ -130,14 +103,6 @@ p {
   border-radius: 8px;
   display: block;
 }
-
-
-/* ========================================
-   Home：外部プロフィールリンク
-======================================== */
-
-
-/* 写真の下に縦並びで配置 */
 
 .home-links {
   display: flex;
@@ -148,95 +113,38 @@ p {
   font-size: 0.9rem;
 }
 
-
-/* リンクの文字 */
-
 .home-links a {
   color: #28594f;
   text-decoration: none;
   font-weight: 600;
 }
 
-
-/* マウスを重ねたとき */
-
 .home-links a:hover {
   color: #194d43;
   text-decoration: underline;
 }
 
-
-/* ========================================
-   スマートフォン対応
-======================================== */
-
-@media (max-width: 600px) {
-
-  /* プロフィールを縦並びにする */
-
-  .home-hero {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-  }
-
-  /* 写真の幅 */
-
-  .home-photo {
-    width: 190px;
-    max-width: 100%;
-  }
-
-  /* 名前の大きさ */
-
-  .home-profile h1 {
-    font-size: 2.2rem;
-  }
-
-}
-
-/* Homeの自動生成タイトルを非表示 */
-body:has(.home-hero) #title-block-header {
-  display: none;
-}
-
-/* 写真とリンクの余白を調整 */
 .home-photo > p,
 .home-links > p,
 .home-affiliation > p {
   margin: 0;
 }
 
-/* Homeの自動生成タイトルを非表示 */
-body:has(.home-hero) #title-block-header {
-  display: none !important;
-}
 
-/* プロフィールの氏名 */
-.home-name {
-  font-size: 2.6rem;
-  font-weight: 700;
-  line-height: 1.3;
-  color: #243d36;
-  margin-bottom: 1.2rem;
-}
+/* スマートフォン対応 */
 
-.home-name p {
-  margin: 0;
-}
+@media (max-width: 600px) {
+  .home-hero {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
 
-/* Homeの氏名を大きく表示 */
+  .home-photo {
+    width: 190px;
+    max-width: 100%;
+  }
 
-.home-profile .home-name {
-  font-size: 3rem;
-  font-weight: 700;
-  line-height: 1.3;
-  color: #243d36;
-  margin-bottom: 1.2rem;
-}
-
-.home-profile .home-name p {
-  font-size: inherit;
-  font-weight: inherit;
-  line-height: inherit;
-  margin: 0;
+  .home-name {
+    font-size: 2.2rem;
+  }
 }
