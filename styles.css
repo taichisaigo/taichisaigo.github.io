@@ -70,18 +70,21 @@ body:has(.home-hero) #title-block-header {
   margin-bottom: 3rem;
 }
 
-.home-name {
-  font-size: 3rem;
-  font-weight: 700;
-  line-height: 1.3;
-  color: #243d36;
+/* Homeの氏名 */
+
+.home-profile .home-name {
   margin-bottom: 1.2rem;
 }
 
-.home-name p {
-  font-size: inherit;
-  font-weight: inherit;
-  line-height: inherit;
+.home-profile .home-name,
+.home-profile .home-name p {
+  font-size: 3.5rem !important;
+  font-weight: 700 !important;
+  line-height: 1.2;
+  color: #243d36;
+}
+
+.home-profile .home-name p {
   margin: 0;
 }
 
