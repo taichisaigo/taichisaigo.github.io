@@ -7,6 +7,7 @@ document.addEventListener("DOMContentLoaded", function () {
     currentPage === "ja.html" ||
     currentPage.endsWith("-ja.html");
 
+  // 日英の対応ページ
   const pages = [
     {
       en: "index.html",
@@ -28,20 +29,28 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   ];
 
+  // URLからファイル名を取得
+  function getFileName(url) {
+    return new URL(url, window.location.href)
+      .pathname.split("/").pop() || "index.html";
+  }
+
   const navLinks = [
     ...document.querySelectorAll("#quarto-header a.nav-link")
   ];
 
+  // 言語切り替えボタン
   const languageSwitch = navLinks.find(link =>
     link.textContent.trim() === "日本語"
   );
 
+  // 現在の言語に合わせてナビゲーションを変更
   pages.forEach(page => {
 
-    const link = navLinks.find(link => {
-      const file = new URL(link.href).pathname.split("/").pop();
-      return file === page.en;
-    });
+    const link = navLinks.find(link =>
+      link !== languageSwitch &&
+      getFileName(link.href) === page.en
+    );
 
     if (!link) return;
 
@@ -53,6 +62,7 @@ document.addEventListener("DOMContentLoaded", function () {
     label.textContent = isJapanese ? page.jaText : page.enText;
 
     const active = target === currentPage;
+
     link.classList.toggle("active", active);
 
     if (active) {
@@ -63,6 +73,19 @@ document.addEventListener("DOMContentLoaded", function () {
 
   });
 
+  // 左上のサイト名も現在の言語のHomeへ
+  const brand = document.querySelector(
+    "#quarto-header a.navbar-brand"
+  );
+
+  if (brand) {
+    brand.setAttribute(
+      "href",
+      isJapanese ? "ja.html" : "index.html"
+    );
+  }
+
+  // 言語切り替えボタン
   if (languageSwitch) {
 
     const counterpart = {
@@ -84,7 +107,6 @@ document.addEventListener("DOMContentLoaded", function () {
       languageSwitch.querySelector(".menu-text") || languageSwitch;
 
     label.textContent = isJapanese ? "English" : "日本語";
-
   }
 
 });
