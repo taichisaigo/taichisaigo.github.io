@@ -22,7 +22,7 @@ Graduate Research Fellow, National Institute for Japanese Language and Linguisti
 
 :::: {.home-photo}
 
-![Taichi Saigo](profile.jpg)
+![](profile.jpg){fig-alt="Taichi Saigo"}
 
 ::: {.home-links}
 
