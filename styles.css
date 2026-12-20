@@ -193,3 +193,15 @@ p {
   }
 
 }
+
+/* Homeの自動生成タイトルを非表示 */
+body:has(.home-hero) #title-block-header {
+  display: none;
+}
+
+/* 写真とリンクの余白を調整 */
+.home-photo > p,
+.home-links > p,
+.home-affiliation > p {
+  margin: 0;
+}
