@@ -20,19 +20,49 @@ h1 {
   margin-bottom: 1.5rem;
 }
 
+/* 大見出し */
+
 h2 {
+  position: relative;
   font-size: 1.4rem;
   font-weight: 600;
   color: #28594f;
   border-bottom: 1px solid #dce5e2;
-  padding-bottom: 0.4rem;
+  padding-bottom: 0.6rem;
   margin-top: 2.5rem;
 }
+
+/* 深緑と水色のアクセント線 */
+
+h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 120px;
+  height: 3px;
+
+  background: linear-gradient(
+    to right,
+    #28594f 0%,
+    #28594f 65%,
+    #82b9c3 65%,
+    #82b9c3 100%
+  );
+
+  border-radius: 2px;
+}
+
+/* 小見出し */
 
 h3 {
   font-size: 1.15rem;
   font-weight: 600;
   color: #28594f;
+
+  border-left: 3px solid #82b9c3;
+  padding-left: 0.7rem;
+  margin-top: 1.8rem;
 }
 
 a {
