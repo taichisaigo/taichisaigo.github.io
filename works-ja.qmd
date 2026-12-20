@@ -1,0 +1,15 @@
+---
+title: "研究業績"
+lang: ja
+toc: true
+---
+
+[English](works.qmd)
+
+## 論文・著書
+
+準備中
+
+## 学会発表
+
+準備中
