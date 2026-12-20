@@ -3,6 +3,7 @@ project:
   pre-render: build_works.py
   resources:
     - navigation.js
+    - niijima-bg.webp
 
 website:
   title: "Taichi Saigo"
