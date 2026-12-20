@@ -6,6 +6,9 @@ website:
   site-url: "https://taichisaigo.github.io/"
   description: "Academic website of Taichi Saigo (西郷太一), a PhD student at SOKENDAI and NINJAL. Research in Japanese linguistics and language documentation."
 
+  page-footer:
+    left: "© 2026 Taichi Saigo"
+    
   navbar:
     background: light
     search: false
