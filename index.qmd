@@ -17,5 +17,4 @@ Japanese syntax, semantics and their Interface.
 ### Language Documentation
 
 I am working with local community members on the documentation and revitalization of the Niijima dialect, spoken on Niijima Island, Tokyo, Japan.<br>
-
 I am also interested in the roles of researchers in community-based language research.
