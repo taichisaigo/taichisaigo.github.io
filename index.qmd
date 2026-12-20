@@ -1,35 +1,40 @@
 ---
 title: "Taichi Saigo"
 lang: en
-title-block-style: none
 ---
 
-<div class="home-hero">
+::: {.home-hero}
 
-  <div class="home-profile">
+:::: {.home-profile}
 
-    <h1>Taichi Saigo</h1>
+# Taichi Saigo
 
-    <div class="home-affiliation">
-      PhD Student, SOKENDAI<br>
-      Graduate Research Fellow, National Institute for Japanese Language and Linguistics (NINJAL)
-    </div>
+::: {.home-affiliation}
 
-  </div>
+PhD Student, SOKENDAI<br>
+Graduate Research Fellow, National Institute for Japanese Language and Linguistics (NINJAL)
 
-  <div class="home-photo">
+:::
 
-    <img src="profile.jpg" alt="Taichi Saigo">
+::::
 
-    <div class="home-links">
-      <a href="https://researchmap.jp/TaichiSaigo">researchmap</a>
-      <a href="https://orcid.org/0009-0006-0488-6074">ORCID</a>
-      <a href="https://x.com/taichi_saigo">X</a>
-    </div>
+:::: {.home-photo}
 
-  </div>
+![Taichi Saigo](profile.jpg)
 
-</div>
+::: {.home-links}
+
+[researchmap](RESEARCHMAP_URL)
+
+[ORCID](ORCID_URL)
+
+[X](X_URL)
+
+:::
+
+::::
+
+:::
 
 ## Research Interests
 
