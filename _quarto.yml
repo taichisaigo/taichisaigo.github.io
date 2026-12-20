@@ -15,6 +15,8 @@ website:
         menu:
           - text: "Home"
             href: index.qmd
+          - text: "Research"
+            href: research.qmd
           - text: "Publications & Presentations"
             href: works.qmd
 
@@ -22,6 +24,8 @@ website:
         menu:
           - text: "ホーム"
             href: ja.qmd
+          - text: "研究"
+            href: research-ja.qmd
           - text: "研究業績"
             href: works-ja.qmd
 
