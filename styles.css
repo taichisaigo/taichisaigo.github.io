@@ -205,3 +205,21 @@ body:has(.home-hero) #title-block-header {
 .home-affiliation > p {
   margin: 0;
 }
+
+/* Homeの自動生成タイトルを非表示 */
+body:has(.home-hero) #title-block-header {
+  display: none !important;
+}
+
+/* プロフィールの氏名 */
+.home-name {
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #243d36;
+  margin-bottom: 1.2rem;
+}
+
+.home-name p {
+  margin: 0;
+}
