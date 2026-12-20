@@ -3,8 +3,7 @@ title: "Taichi Saigo"
 lang: en
 ---
 
-PhD Student, SOKENDAI
-
+PhD Student, SOKENDAI<br>
 National Institute for Japanese Language and Linguistics (NINJAL)
 
 ## About Me
