@@ -31,6 +31,8 @@ website:
             href: research-ja.qmd
           - text: "研究業績"
             href: works-ja.qmd
+          - text: "CV"
+            href: cv.qmd
 
 format:
   html:
