@@ -45,6 +45,13 @@ I am also interested in the roles of researchers in community-based language res
 
 :::
 
+::: {.home-email}
+
+**Email**<br>
+taichi.saigo [AT] ninjal.ac.jp
+
+:::
+
 ::::
 
 :::
