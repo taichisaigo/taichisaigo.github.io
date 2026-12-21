@@ -345,3 +345,19 @@ footer.footer .nav-footer::before {
   background-position: center;
   background-repeat: no-repeat;
 }
+
+/* メールアドレス */
+
+.home-email {
+  margin-top: 0.8rem;
+  text-align: center;
+  font-size: 0.65rem;
+  line-height: 1.6;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  color: #52655f;
+}
+
+.home-email p {
+  margin: 0;
+}
