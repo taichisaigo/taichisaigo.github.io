@@ -326,3 +326,22 @@ body:has(.home-hero) #title-block-header {
   color: #28594f !important;
   font-weight: 700;
 }
+
+/* ========================================
+   フッター：新島の海をイメージした曲線
+======================================== */
+
+footer.footer .nav-footer::before {
+  content: "";
+  display: block;
+  flex: 0 0 100%;
+  width: 100%;
+  height: 28px;
+  margin-bottom: 0.8rem;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 32' preserveAspectRatio='none'%3E%3Cpath d='M0 12 C150 0 300 24 450 12 S750 0 900 12 S1050 24 1200 12' fill='none' stroke='%2382b9c3' stroke-width='2'/%3E%3Cpath d='M0 19 C150 7 300 31 450 19 S750 7 900 19 S1050 31 1200 19' fill='none' stroke='%2328594f' stroke-opacity='0.35' stroke-width='1'/%3E%3C/svg%3E");
+
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
