@@ -38,18 +38,25 @@
     {
       "kind": "presentation",
       "title": {
-        "ja": "リジェネラティブな危機言語研究に向けて"
+        "ja": "リジェネラティブな危機言語研究に向けて",
+        "en": "Toward Regenerative Approaches to Endangered Language Research"
       },
       "contributors": {
         "ja": [
           "西郷太一",
           "谷口ジョイ",
           "山田真寛"
+        ],
+        "en": [
+          "Taichi Saigo",
+          "Joy Taniguchi",
+          "Masahiro Yamada"
         ]
       },
       "date": "2026-09-03",
       "venue": {
-        "ja": "令和8年度 第1回「危機言語の保存と日琉諸語のプロソディー」合同研究発表会"
+        "ja": "令和8年度 第1回「危機言語の保存と日琉諸語のプロソディー」合同研究発表会",
+        "en": "1st Joint Research Meeting on Endangered Language Preservation and the Prosody of Japonic Languages (FY2026)"
       },
       "presentation_type": "oral_presentation"
     },
@@ -90,48 +97,63 @@
     {
       "kind": "presentation",
       "title": {
-        "ja": "東京都新島における児童生徒の方言意識"
+        "ja": "東京都新島における児童生徒の方言意識",
+        "en": "Dialect Attitudes among Schoolchildren in Niijima, Tokyo"
       },
       "contributors": {
         "ja": [
           "西郷太一"
+        ],
+        "en": [
+          "Taichi Saigo"
         ]
       },
       "date": "2026-05-23",
       "venue": {
-        "ja": "日本語学会2026年度春季大会"
+        "ja": "日本語学会2026年度春季大会",
+        "en": "The 2026 Spring Conference of the Society for Japanese Linguistics"
       },
       "presentation_type": "poster_presentation"
     },
     {
       "kind": "presentation",
       "title": {
-        "ja": "新島方言ドキュメンテーションのこれまでとこれから－協働体制の構築に向けて"
+        "ja": "新島方言ドキュメンテーションのこれまでとこれから－協働体制の構築に向けて",
+        "en": "Past and Future Directions of Niijima Dialect Documentation: Toward Building a Collaborative Framework"
       },
       "contributors": {
         "ja": [
           "西郷太一"
+        ],
+        "en": [
+          "Taichi Saigo"
         ]
       },
       "date": "2026-03-14",
       "venue": {
-        "ja": "令和7年度 第2回「危機言語の保存と日琉諸語のプロソディー」合同研究発表会"
+        "ja": "令和7年度 第2回「危機言語の保存と日琉諸語のプロソディー」合同研究発表会",
+        "en": "2nd Joint Research Meeting on Endangered Language Preservation and the Prosody of Japonic Languages (FY2025)"
       },
       "presentation_type": "oral_presentation"
     },
     {
       "kind": "presentation",
       "title": {
-        "ja": "「言語 × 伝統生態知 × 地理情報」による新島方言ドキュメンテーションの試み"
+        "ja": "「言語 × 伝統生態知 × 地理情報」による新島方言ドキュメンテーションの試み",
+        "en": "Documenting the Niijima Dialect through Language, Traditional Ecological Knowledge, and Geographic Information"
       },
       "contributors": {
         "ja": [
           "西郷太一"
+        ],
+        "en": [
+          "Taichi Saigo"
         ]
       },
       "date": "2026-02-28",
       "venue": {
-        "ja": "第4回 DH若手の会（2026冬）"
+        "ja": "第4回 DH若手の会（2026冬）",
+        "en": "4th Digital Humanities Early-Career Researchers’ Meeting (Winter 2026)"
       },
       "presentation_type": "poster_presentation"
     },
@@ -333,7 +355,8 @@
       },
       "date": "2024-03",
       "venue": {
-        "ja": "日本語文法 / 日本語文法学会 編"
+        "ja": "日本語文法 / 日本語文法学会 編",
+        "en": "Journal of Japanese Grammar"
       },
       "volume": "24",
       "number": "1",
@@ -354,7 +377,8 @@
       },
       "date": "2024-03",
       "venue": {
-        "ja": "日本エドワード・サピア協会研究年報"
+        "ja": "日本エドワード・サピア協会研究年報",
+        "en": "Bulletin of the Edward Sapir Society of Japan"
       },
       "number": "38",
       "starting_page": "21",
@@ -364,7 +388,8 @@
     {
       "kind": "book",
       "title": {
-        "ja": "新島若郷方言百科事典－若郷の世界"
+        "ja": "新島若郷方言百科事典－若郷の世界",
+        "en": "Niijima Wakagō Dialect Encyclopedia: The World of Wakagō"
       },
       "contributors": {
         "ja": [
@@ -376,11 +401,22 @@
           "前田好眞江",
           "宮川清み",
           "山本新"
+        ],
+        "en": [
+          "Asako Isobe",
+          "Tatsue Iwanaga",
+          "Masao Kokubo",
+          "Taichi Saigo",
+          "Sawami Sakurai",
+          "Y. Maeda",
+          "Kiyomi Miyagawa",
+          "Arata Yamamoto"
         ]
       },
       "date": "2026-05",
       "publisher": {
-        "ja": "新島方言プロジェクト"
+        "ja": "新島方言プロジェクト",
+        "en": "Niijima Dialect Project"
       },
       "role": "editor"
     }
