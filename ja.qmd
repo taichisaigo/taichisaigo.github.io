@@ -45,6 +45,13 @@ lang: ja
 
 :::
 
+::: {.home-email}
+
+**Email**<br>
+taichi.saigo [AT] ninjal.ac.jp
+
+:::
+
 ::::
 
 :::
